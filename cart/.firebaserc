@@ -1,0 +1,13 @@
+{
+  "projects": {},
+  "targets": {
+    "lunara-serverless": {
+      "hosting": {
+        "lunara-cart": [
+          "lunara-cart"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}

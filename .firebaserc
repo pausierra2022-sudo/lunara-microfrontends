@@ -1,0 +1,25 @@
+
+{
+  "projects": {
+    "default": "lunara-serverless"
+  },
+  "targets": {
+    "lunara-serverless": {
+      "hosting": {
+        "lunara-react-firebase": [
+          "lunara-react-firebase"
+        ],
+        "lunara-container": [
+          "lunara-container"
+        ],
+        "lunara-catalog": [
+          "lunara-catalog"
+        ],
+        "lunara-cart": [
+          "lunara-cart"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
